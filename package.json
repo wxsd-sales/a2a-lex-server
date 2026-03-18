@@ -1,0 +1,32 @@
+{
+  "name": "a2a-lex-server",
+  "version": "1.0.0",
+  "description": "Agent-to-Agent server for AWS Lex bot integration",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "aws",
+    "lex",
+    "a2a",
+    "chatbot",
+    "express"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@aws-sdk/client-lex-runtime-v2": "^3.703.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "dotenv": "^16.4.7"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
+
